@@ -1,0 +1,8 @@
+com/pollingsystem/repository/InMemoryPollRepository.class
+com/pollingsystem/repository/PollRepository.class
+com/pollingsystem/model/PollResult.class
+com/pollingsystem/model/User.class
+com/pollingsystem/PollingSystemDemo.class
+com/pollingsystem/service/PollService.class
+com/pollingsystem/model/Poll.class
+com/pollingsystem/model/Vote.class

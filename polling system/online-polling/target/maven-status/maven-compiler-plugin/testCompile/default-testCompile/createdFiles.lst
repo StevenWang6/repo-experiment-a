@@ -1,0 +1,6 @@
+com/pollingsystem/service/PollServiceIntegrationTest.class
+com/pollingsystem/model/PollTest.class
+com/pollingsystem/model/VoteTest.class
+com/pollingsystem/repository/InMemoryPollRepositoryTest.class
+com/pollingsystem/model/PollResultTest.class
+com/pollingsystem/model/UserTest.class
